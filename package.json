@@ -1,0 +1,39 @@
+{
+  "name": "akro-lang",
+  "displayName": "Akro Language",
+  "description": "Syntax highlighting and snippets for the Akro programming language",
+  "version": "0.1.0",
+  "publisher": "ankitkhileryy",
+  "author": "Ankit Bishnoi (@ankitkhileryy)",
+  "license": "MIT",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Programming Languages"],
+  "keywords": ["akro", "programming-language", "syntax"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ankitkhileryy/akro-vscode"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "akro",
+        "aliases": ["Akro", "akro"],
+        "extensions": [".akro"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "akro",
+        "scopeName": "source.akro",
+        "path": "./syntaxes/akro.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "akro",
+        "path": "./snippets/akro.json"
+      }
+    ]
+  }
+}
